@@ -1,9 +1,33 @@
 <p align="center"><img src="screens/vybe.png" width="100" alt="Логотип VYBE"></p>
 <h1 align="center">VYBE · Яндекс Музыка</h1>
-<p align="center">Плеер для браузера с темами, статистикой и статусом в Discord<br><b>0.9.5 · Бета для компьютера</b> · <a href="https://github.com/veinlegenda">veinlegenda</a></p>
+<p align="center">Плеер для Windows и браузера с темами, статистикой и статусом в Discord<br><a href="#desktop">Desktop 0.5.2 Beta</a> · <a href="#browser">Расширение 0.9.5 Beta</a> · <a href="https://github.com/veinlegenda">veinlegenda</a></p>
 
 <a id="download"></a>
 ## Скачать
+
+| Вариант | Скачать |
+|---|---|
+| **Windows x64** · с ярлыками | [Установить VYBE Desktop](https://github.com/veinlegenda/VYBE-YANDEX-MUSIC-COMPANION/releases/download/desktop-v0.5.2-beta/VYBE-Setup.exe) |
+| **Windows x64** · запуск из папки | [Скачать переносную версию](https://github.com/veinlegenda/VYBE-YANDEX-MUSIC-COMPANION/releases/download/desktop-v0.5.2-beta/VYBE-Portable.zip) |
+| **Расширение** · Firefox, Chrome, Edge и другие | [Выбрать браузер](#browser) |
+
+<a id="desktop"></a>
+## VYBE Desktop · 0.5.2 Beta
+
+> [!IMPORTANT]
+> **Приложение находится в открытом бета-тестировании.** Мы продолжаем дорабатывать VYBE Desktop. Возможны ошибки, задержки и повышенный расход памяти. [Расскажи о проблеме](https://github.com/veinlegenda/VYBE-YANDEX-MUSIC-COMPANION/issues) — укажи версию Windows и шаги, на которых она возникает.
+
+1. Выбери один из двух файлов для Windows в таблице выше. Запусти **VYBE-Setup.exe** или распакуй **VYBE-Portable.zip** целиком и открой **VYBE.exe**. Нужен [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
+2. Нажми **Яндекс Музыка**, проверь адрес сайта Яндекса, войди в аккаунт и нажми **К плееру**. Отдельное расширение для Desktop не требуется.
+3. Для отображения трека в Discord открой настольный Discord и включи **Настройки → Discord → Rich Presence**. Мост уже входит в Desktop.
+4. Для проверки новых версий открой **Настройки → Основные**. Установка обновлений выполняется вручную. Перед обновлением полностью закрой VYBE, включая значок в трее.
+
+Файлы без цифровой подписи. [Описание выпуска](https://github.com/veinlegenda/VYBE-YANDEX-MUSIC-COMPANION/releases/tag/desktop-v0.5.2-beta) · [Контрольные суммы SHA-256](https://github.com/veinlegenda/VYBE-YANDEX-MUSIC-COMPANION/releases/download/desktop-v0.5.2-beta/SHA256SUMS.txt)
+
+Профиль Яндекса хранится в <code>%LOCALAPPDATA%\VYBE\Desktop\Profile</code> на этом ПК. На общем компьютере используй **Выйти из Яндекса** в окне сайта. Установленная и переносная версии используют один профиль.
+
+<a id="browser"></a>
+## Расширение для браузера · 0.9.5 Beta
 
 Выбери **один ZIP** под свой браузер. Для работы плеера достаточно этого архива и открытой вкладки [Яндекс Музыки](https://music.yandex.ru/). Установщик для Windows нужен только для дополнительных функций.
 
@@ -20,7 +44,7 @@
 
 ![Главная страница VYBE с плеером и визуализатором](screens/home.png)
 
-## Установка на компьютере
+## Установка расширения
 
 Распакуй скачанный ZIP. В Windows щёлкни по архиву правой кнопкой мыши → **Извлечь всё**. Сохрани файлы в постоянной папке, например `Документы\VYBE`. В ней должны лежать `manifest.json`, `index.html` и папка `images`. Браузеру нужна именно эта папка. Не открывай `index.html` двойным кликом.
 
@@ -65,7 +89,7 @@
 
 Для [Safari](https://developer.apple.com/safari/extensions/) нужна отдельная сборка. Версий для iPhone, iPad и Android в этом выпуске нет. Установщик Discord предназначен для Windows.
 
-## Первый запуск
+## Первый запуск расширения
 
 1. Открой [Яндекс Музыку](https://music.yandex.ru/) **в том же браузере и профиле**, где установлен VYBE. Войди на сайте. Если вкладка уже была открыта, перезагрузи её.
 2. Включи трек. Оставь вкладку открытой. Если браузер запрещает воспроизведение, сначала нажми Play на сайте.
@@ -84,7 +108,7 @@
 
 </details>
 
-## Discord и мини-плеер в Windows
+## Discord и мини-плеер для расширения в Windows
 
 В этой сборке проверены встроенные файлы установщика. Установка в Windows и передача активности в запущенный Discord требуют проверки на реальном компьютере.
 
@@ -96,7 +120,7 @@
 
 Для удаления закрой браузеры, снова запусти установщик и нажми **Удалить**. Расширение удаляется отдельно на странице расширений браузера. Компонент связывается с браузером через Native Messaging ([Chrome](https://developer.chrome.com/docs/extensions/develop/concepts/native-messaging), [Edge](https://learn.microsoft.com/en-us/microsoft-edge/extensions/developer-guide/native-messaging)). Работа моста в Opera и Яндекс Браузере ещё не подтверждена.
 
-## Обновления
+## Обновления расширения
 
 Внизу **Настроек** нажми **Проверить обновления**. По желанию включи ежедневную проверку при открытии VYBE. Расширение запрашивает на GitHub только номер версии. Обновление устанавливается вручную.
 
